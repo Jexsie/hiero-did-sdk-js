@@ -40,7 +40,6 @@ jobs:
           echo "HEDERA_OPERATOR_ID=${{ steps.solo.outputs.accountId }}"
           echo "HEDERA_OPERATOR_KEY=${{ steps.solo.outputs.privateKey }}"
           echo "ADMIN_KEY=${{ steps.solo.outputs.privateKey }}"
-          echo "PUBLIC_KEY=${{ steps.solo.outputs.publicKey }}"
 
       - name: Run tests
         timeout-minutes: 15
